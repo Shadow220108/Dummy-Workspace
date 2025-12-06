@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Shadow's Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="header">
+        <h1>Shadow's Workspace</h1>
+    </div>
+    <div class="dashboard">
+        <div class="box timer-box">
+            <h2>Pomodoro Timer</h2>
+        <div class="clock-display">
+            <div class="digits">
+                <span id="min-tens" class="num-card">0</span>
+                <span id="min-ones" class="num-card">0</span>
+            </div>
+            <div class="colon">:</div>
+            <div class="digits">
+                <span id="sec-tens" class="num-card">0</span>
+                <span id="sec-ones" class="num-card">0</span>
+            </div>
+        </div>
+        <div class="buttons">
+            <button onclick="start()">START</button>
+            <button onclick="reset()">RESET</button>
+        </div>
+    </div>
+    <div class="box todo-box">
+        <h2> TO-DO List</h2>
+        <div class="add-task">
+            <input type="text" id="inp" placeholder="New Task...">
+            <button onclick="add()">+</button>
+        </div>
+        <ul id="list"></ul>
+    </div>
+    <div class="box music-box">
+        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/78lWPOkG1nzQOWt5ScnQCD?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="box note-box">
+        <h2> Notepad </h2>
+        <div class="paper-bg">
+            <textarea id="notes" placeholder="Today I did..."></textarea>
+        </div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
