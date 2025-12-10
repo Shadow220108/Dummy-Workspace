@@ -69,7 +69,6 @@ function save() {
 
     localStorage.setItem("notes", n);
     localStorage.setItem("todos", t);
-    // console.log("saved");
 }
 window.onload = function() {
     if(localStorage.getItem("notes")) {
